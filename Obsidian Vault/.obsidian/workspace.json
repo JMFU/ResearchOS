@@ -1,0 +1,210 @@
+{
+  "main": {
+    "id": "8ed5ff2bfc6b619c",
+    "type": "split",
+    "children": [
+      {
+        "id": "de30e7fb0bf598c9",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1901eea8c0210346",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "Nueva pestaña"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "ab85ebfc2d55edd6",
+    "type": "split",
+    "children": [
+      {
+        "id": "f60c24165131b26b",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "62580cbbfb98b47e",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Explorador de archivos"
+            }
+          },
+          {
+            "id": "b0a3e49eac7fbad5",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Buscar"
+            }
+          },
+          {
+            "id": "2150a2eb0fc986fa",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Marcadores"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "01af3752de6b8900",
+    "type": "split",
+    "children": [
+      {
+        "id": "43ce9f6ce0ab79e2",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "ab0c870eab71229c",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Bienvenido.md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Enlaces entrantes de Bienvenido"
+            }
+          },
+          {
+            "id": "394ac24d93d69075",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Bienvenido.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Enlaces salientes de Bienvenido"
+            }
+          },
+          {
+            "id": "608f6dfcfb63386b",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Etiquetas"
+            }
+          },
+          {
+            "id": "6e249dfb5be12c3a",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "Todas las propiedades"
+            }
+          },
+          {
+            "id": "9d65ed573a47fad3",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Bienvenido.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Esquema de Bienvenido"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Abrir selector rápido": false,
+      "graph:Abrir vista gráfica": false,
+      "canvas:Crear nuevo lienzo": false,
+      "daily-notes:Abrir la nota de hoy": false,
+      "templates:Insertar plantilla": false,
+      "command-palette:Abrir paleta de comandos": false,
+      "bases:Crear nueva base": false
+    }
+  },
+  "active": "1901eea8c0210346",
+  "lastOpenFiles": [
+    "Causal AI.md",
+    "Bienvenido.md",
+    "Econometrics/# Paper  ## Citation  ## Research Question  ## Problem  ## Contribution  ## Method  ## Dataset  ## Variables  ## Results  ## Limitations  ## Future Research  ## My Ideas  ## Related Questions  ## Related Papers.md",
+    "Vision.md.md",
+    "Decision Support.md",
+    "Resilience.md.md",
+    "Forecasting.md",
+    "Research Domains.md.md",
+    "Energy Systems.md",
+    "Estructura base de artículo.md",
+    "Research Questions.md.md",
+    "Machine Learning",
+    "Econometrics",
+    "Energy Economics",
+    "Literature",
+    "Gran pregunta científica.md.md",
+    "Trustworthy AI.md",
+    "Evolución de la agenda.md",
+    "Ejes transversales.md",
+    "Sin título 1.md",
+    "Energy Systems Causal AI.md",
+    "Methods.md.md",
+    "Datasets.md.md",
+    "Projects.md.md",
+    "Research Agenda.md.md"
+  ]
+}
